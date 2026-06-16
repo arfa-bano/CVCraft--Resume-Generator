@@ -1,0 +1,153 @@
+body {
+    background: #0f172a;
+    color: white;
+}
+
+.container {
+    background: #ffffff;
+    transition: 0.3s;
+    color: #111;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+.card{
+border:none;
+box-shadow:
+0 2px 8px
+rgba(0,0,0,.08);
+}
+
+.background {
+    background: #111827;
+    color: white;
+}
+
+.myimg {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+h1, h3, h4 {
+    font-weight: 700;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+#cv-template a{
+color: white;
+text-decoration:none;
+font-weight:600;
+}
+
+#cv-template a:hover{
+text-decoration:underline;
+}
+
+#cv-template {
+    display: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0a66c2, #004182);
+    border: none;
+    border-radius: 30px;
+}
+
+.btn-sm.btn-primary {
+    background: linear-gradient(135deg, #17a2b8, #0d6efd);
+    border: none;
+}
+
+.btn.background {
+    background: linear-gradient(135deg,  #0f172a, #111827);
+    color: white;
+    border: none;
+}
+
+button {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+
+
+/* TABLET */
+
+@media (max-width: 992px){
+
+.container{
+padding:15px;
+}
+
+.myimg{
+width:150px;
+height:150px;
+}
+
+}
+
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+.container{
+width:95%;
+padding:15px;
+}
+
+.col-md-6,
+.col-md-4,
+.col-md-8{
+width:100%;
+}
+
+.myimg{
+width:120px;
+height:120px;
+}
+
+button{
+width:100%;
+}
+
+h1{
+font-size:24px;
+}
+
+h3{
+font-size:20px;
+}
+
+textarea,
+input{
+margin-bottom:10px;
+}
+
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width:480px){
+
+.myimg{
+width:100px;
+height:100px;
+}
+
+h1{
+font-size:20px;
+}
+
+h3{
+font-size:18px;
+}
+
+}
